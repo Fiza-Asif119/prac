@@ -1,0 +1,22 @@
+.navbar{
+    background-color: #06B6D4 !important;
+    font-weight: bold;
+}
+.bgImg{
+    width: 60px;
+    height: 50px;
+}
+.post{
+    border-style: none;
+}
+.btn{
+    background-color: #06B6D4;
+    font-weight: bold;
+}
+.txt{
+    color: white;
+}
+.card-body{
+    background-repeat: no-repeat;
+    background-size: cover;
+}
